@@ -1,0 +1,4378 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0E1012">
+  <title>Eifelwerk · Kfz-Meisterbetrieb &amp; Fahrzeugpflege in 56727 Mayen</title>
+  <meta name="description" content="Kfz-Meisterbetrieb & Fahrzeugpflege in 56727 Mayen nahe A48: Inspektion nach Herstellervorgabe, HU/AU im Haus, Bremsen, Smart Repair & Keramikversiegelung mit transparentem Preisrechner.">
+  <meta name="robots" content="noindex, nofollow">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Eifelwerk – Kfz-Meisterbetrieb & Fahrzeugpflege",
+    "description": "Kfz-Meisterbetrieb und Fahrzeugpflege in Mayen nahe der A48. Wartung nach Herstellervorgabe, HU/AU im Haus, Smart Repair und Keramikversiegelung.",
+    "telephone": "+49 2651 000000",
+    "priceRange": "€€",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Musterstraße 12",
+      "addressLocality": "Mayen",
+      "postalCode": "56727",
+      "addressRegion": "Rheinland-Pfalz",
+      "addressCountry": "DE"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 50.3280,
+      "longitude": 7.2229
+    },
+    "openingHours": [
+      "Mo-Fr 07:30-18:00",
+      "Sa 09:00-13:00"
+    ],
+    "areaServed": [
+      "Mayen",
+      "Mendig",
+      "Polch",
+      "Ettringen",
+      "Kottenheim",
+      "Andernach",
+      "Koblenz"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg-base: #0E1012;
+      --bg-elevated: #15181B;
+      --bg-panel: #1B1F23;
+      --bg-panel-hover: #22272D;
+      --border: #2A3036;
+      --border-strong: #39414A;
+      --text-primary: #E8EAED;
+      --text-secondary: #9AA3AD;
+      --accent: #F5B700;
+      --accent-hover: #FFCA28;
+      --accent-dim: rgba(245, 183, 0, 0.14);
+      --steel: #7C8B99;
+      --success: #2EB872;
+      --danger: #E05252;
+      --font-sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      --radius-sm: 4px;
+      --radius-md: 6px;
+      --radius-lg: 8px;
+      --shadow-card: 0 12px 28px rgba(0, 0, 0, 0.35);
+      --container-max: 1220px;
+      --header-offset: 77px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: var(--header-offset);
+      overflow-x: clip;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    section[id] {
+      scroll-margin-top: var(--header-offset);
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.55;
+      overflow-x: clip;
+      padding-bottom: calc(82px + env(safe-area-inset-bottom));
+    }
+
+    @media (min-width: 768px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding-inline: 28px;
+      }
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .condensed {
+      font-stretch: condensed;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      font-weight: 800;
+    }
+
+    /* Icons */
+    .icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      stroke: currentColor;
+      stroke-width: 1.75;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .icon-sm {
+      width: 15px;
+      height: 15px;
+    }
+
+    .icon-lg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .icon-star {
+      fill: var(--accent);
+      stroke: var(--accent);
+    }
+
+    /* Demo Top Strip */
+    .demo-banner {
+      background-color: #121518;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 12px;
+      line-height: 1.35;
+      padding: 6px 12px;
+      text-align: center;
+      letter-spacing: 0.02em;
+    }
+
+    .demo-banner strong {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(14, 16, 18, 0.96);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 64px;
+      padding-block: 8px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border: 1px solid var(--accent);
+      background: var(--bg-panel);
+      border-radius: var(--radius-sm);
+      display: grid;
+      place-items: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-size: 19px;
+      line-height: 1;
+      color: var(--text-primary);
+      letter-spacing: 0.04em;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-top: 3px;
+    }
+
+    .header-status {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 12.5px;
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+
+    @media (min-width: 960px) {
+      .header-status {
+        display: inline-flex;
+      }
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--steel);
+      flex-shrink: 0;
+    }
+
+    .status-dot.is-open {
+      background-color: var(--success);
+      box-shadow: 0 0 0 3px rgba(46, 184, 114, 0.2);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .header-nav-link {
+      display: none;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      border-radius: var(--radius-sm);
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .header-nav-link:hover {
+      color: var(--text-primary);
+      background-color: var(--bg-panel);
+    }
+
+    @media (min-width: 1100px) {
+      .header-nav-link {
+        display: inline-flex;
+      }
+    }
+
+    /* Mobile status line under header inside hero or compact bar */
+    .mobile-status-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 16px;
+      background-color: var(--bg-elevated);
+      border-bottom: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .mobile-status-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--text-primary);
+      font-weight: 600;
+      min-width: 0;
+    }
+
+    @media (min-width: 960px) {
+      .mobile-status-strip {
+        display: none;
+      }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 14px;
+      line-height: 1.2;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+      text-align: center;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #0E1012;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-panel);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-panel-hover);
+      border-color: var(--steel);
+    }
+
+    .btn-ghost {
+      background-color: transparent;
+      color: var(--text-secondary);
+      border-color: var(--border);
+    }
+
+    .btn-ghost:hover {
+      color: var(--text-primary);
+      border-color: var(--steel);
+      background-color: var(--bg-panel);
+    }
+
+    .btn-call-compact {
+      min-height: 44px;
+      padding: 8px 12px;
+      font-size: 13px;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background-color: var(--bg-base);
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .hero-media {
+      position: relative;
+      width: 100%;
+      height: 38vh;
+      min-height: 220px;
+      max-height: 360px;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .hero-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(14, 16, 18, 0.08) 0%,
+        rgba(14, 16, 18, 0.28) 55%,
+        var(--bg-base) 100%
+      );
+      pointer-events: none;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 55% 60%;
+      opacity: 1;
+    }
+
+    .hero-media.is-fallback {
+      height: 24px;
+      min-height: 0;
+    }
+
+    .hero-media.is-fallback img {
+      display: none;
+    }
+
+    .hero-overlay {
+      display: none;
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(14, 16, 18, 0.86) 0%, rgba(14, 16, 18, 0.66) 38%, rgba(14, 16, 18, 0.24) 68%, rgba(14, 16, 18, 0.22) 100%),
+        linear-gradient(0deg, rgba(14, 16, 18, 0.82) 0%, rgba(14, 16, 18, 0.18) 42%, rgba(14, 16, 18, 0.14) 100%);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .hero-grid-accent {
+      display: none;
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background-image:
+        linear-gradient(to right, rgba(124, 139, 153, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(124, 139, 153, 0.05) 1px, transparent 1px);
+      background-size: 44px 44px;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding-block: 14px 28px;
+    }
+
+    @media (min-width: 768px) {
+      .hero {
+        background-image:
+          linear-gradient(to right, rgba(124, 139, 153, 0.08) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(124, 139, 153, 0.08) 1px, transparent 1px);
+        background-size: 40px 40px;
+      }
+
+      .hero-media {
+        position: absolute;
+        inset: 0;
+        height: auto;
+        min-height: 0;
+        max-height: none;
+      }
+
+      .hero-media::after {
+        display: none;
+      }
+
+      .hero-media img {
+        object-position: 60% 42%;
+      }
+
+      .hero-media.is-fallback {
+        height: auto;
+      }
+
+      .hero-overlay,
+      .hero-grid-accent {
+        display: block;
+      }
+
+      .hero-content {
+        padding-block: 68px 56px;
+      }
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 10px;
+      background-color: rgba(27, 31, 35, 0.92);
+      border: 1px solid var(--border-strong);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      margin: 0 0 14px;
+      font-size: clamp(31px, 6.2vw, 54px);
+      line-height: 1.04;
+      color: var(--text-primary);
+      max-width: 780px;
+    }
+
+    .hero-subline {
+      margin: 0 0 24px;
+      font-size: clamp(15px, 2.2vw, 18px);
+      color: #C7CED6;
+      max-width: 660px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    @media (min-width: 540px) {
+      .hero-ctas {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+    }
+
+    .hero-ctas .btn {
+      min-height: 48px;
+      padding-inline: 20px;
+      font-size: 15px;
+    }
+
+    .hero-wa-note {
+      margin: 0 0 18px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      line-height: 1.4;
+    }
+
+    @media (min-width: 768px) {
+      .hero-wa-note {
+        margin-bottom: 22px;
+      }
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(57, 65, 74, 0.7);
+    }
+
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 8px;
+      background-color: rgba(21, 24, 27, 0.92);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      line-height: 1.25;
+      font-weight: 600;
+      color: var(--text-primary);
+      min-width: 0;
+    }
+
+    @media (min-width: 768px) {
+      .trust-strip {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding-top: 18px;
+      }
+
+      .trust-pill {
+        padding: 6px 10px;
+        font-size: 12.5px;
+      }
+    }
+
+    .trust-pill .icon {
+      color: var(--accent);
+    }
+
+    /* Fact Bar */
+    .fact-bar {
+      background-color: var(--bg-elevated);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .fact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @media (min-width: 900px) {
+      .fact-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .fact-item {
+      padding: 16px 14px;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .fact-item:nth-child(2n) {
+      border-right: none;
+    }
+
+    @media (min-width: 900px) {
+      .fact-item {
+        border-bottom: none;
+        padding: 20px 18px;
+      }
+      .fact-item:nth-child(2n) {
+        border-right: 1px solid var(--border);
+      }
+      .fact-item:last-child {
+        border-right: none;
+      }
+    }
+
+    .fact-value {
+      font-size: 17px;
+      color: var(--accent);
+      line-height: 1.15;
+    }
+
+    .fact-label {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      line-height: 1.35;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-alt {
+      background-color: var(--bg-elevated);
+    }
+
+    @media (min-width: 768px) {
+      .section {
+        padding-block: 68px;
+      }
+    }
+
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 28px;
+      max-width: 760px;
+    }
+
+    .section-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: clamp(24px, 4.2vw, 36px);
+      color: var(--text-primary);
+    }
+
+    .section-desc {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 15px;
+    }
+
+    /* Services Grid */
+    .services-swipe-hint {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+      margin: -12px 0 10px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .services-grid {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: 16px;
+      margin-inline: -16px;
+      padding-inline: 16px;
+      padding-bottom: 4px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .services-grid::-webkit-scrollbar {
+      display: none;
+    }
+
+    .services-grid .service-card {
+      flex: 0 0 82vw;
+      max-width: 340px;
+      scroll-snap-align: start;
+    }
+
+    @media (min-width: 768px) {
+      .services-swipe-hint {
+        display: none;
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        overflow-x: visible;
+        scroll-snap-type: none;
+        scroll-padding-inline: 0;
+        margin-inline: 0;
+        padding-inline: 0;
+        padding-bottom: 0;
+      }
+
+      .services-grid .service-card {
+        flex: none;
+        max-width: none;
+        scroll-snap-align: none;
+      }
+    }
+
+    @media (min-width: 1080px) {
+      .services-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .service-card {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .service-card:hover {
+      border-color: var(--border-strong);
+      background-color: var(--bg-panel-hover);
+    }
+
+    .service-top {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .service-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .service-icon-box {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-sm);
+      background-color: var(--bg-base);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      color: var(--accent);
+    }
+
+    .service-price-tag {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--accent);
+      background: var(--accent-dim);
+      border: 1px solid rgba(245, 183, 0, 0.32);
+      padding: 4px 8px;
+      border-radius: var(--radius-sm);
+    }
+
+    .service-title {
+      margin: 0;
+      font-size: 17px;
+      color: var(--text-primary);
+      line-height: 1.25;
+      font-weight: 700;
+    }
+
+    .service-desc {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .service-bottom {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .service-duration {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--steel);
+      font-weight: 600;
+    }
+
+    .service-card .btn {
+      width: 100%;
+      justify-content: space-between;
+      padding-inline: 12px;
+      font-size: 13.5px;
+    }
+
+    /* Calculator */
+    .calc-shell {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (min-width: 1024px) {
+      .calc-shell {
+        grid-template-columns: minmax(0, 1.45fr) minmax(340px, 1fr);
+        gap: 24px;
+      }
+    }
+
+    .calc-panel {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .calc-panel {
+        padding: 24px;
+      }
+    }
+
+    .calc-step {
+      padding-bottom: 22px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .calc-step:last-child {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+
+    .step-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 12px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 26px;
+      height: 26px;
+      padding: 0 6px;
+      border-radius: var(--radius-sm);
+      background-color: var(--accent);
+      color: #0E1012;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .class-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .class-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+    }
+
+    .class-btn {
+      min-height: 48px;
+      padding: 8px 10px;
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      color: var(--text-primary);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 2px;
+      text-align: left;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .class-btn:hover {
+      border-color: var(--steel);
+    }
+
+    .class-btn.is-active {
+      background-color: var(--accent-dim);
+      border-color: var(--accent);
+    }
+
+    .class-btn-name {
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .class-btn-mult {
+      font-size: 11px;
+      line-height: 1.25;
+      color: var(--text-secondary);
+    }
+
+    .class-btn.is-active .class-btn-mult {
+      color: var(--accent);
+    }
+
+    .chips-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 560px) {
+      .chips-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .service-chip {
+      min-height: 48px;
+      padding: 10px 12px;
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      color: var(--text-primary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      text-align: left;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .service-chip:hover {
+      border-color: var(--steel);
+    }
+
+    .service-chip.is-active {
+      background-color: var(--accent-dim);
+      border-color: var(--accent);
+    }
+
+    .chip-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+
+    .chip-check {
+      width: 18px;
+      height: 18px;
+      border-radius: 3px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-base);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      color: #0E1012;
+    }
+
+    .service-chip.is-active .chip-check {
+      background-color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .chip-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .chip-price {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--accent);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 640px) {
+      .options-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .option-card {
+      min-height: 52px;
+      padding: 10px 12px;
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .option-card:hover {
+      border-color: var(--steel);
+    }
+
+    .option-card.is-active {
+      background-color: var(--accent-dim);
+      border-color: var(--accent);
+    }
+
+    .option-card input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .option-body {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .option-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.25;
+    }
+
+    .option-price {
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Summary & Form Column */
+    .calc-summary-sticky {
+      position: static;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    @media (min-width: 1024px) {
+      .calc-summary-sticky {
+        position: sticky;
+        top: 84px;
+      }
+    }
+
+    .price-box {
+      background-color: var(--bg-base);
+      border: 1px solid var(--border-strong);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .price-box-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .price-box-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-secondary);
+    }
+
+    .reset-btn {
+      background: transparent;
+      border: none;
+      color: var(--steel);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 4px 6px;
+      border-radius: var(--radius-sm);
+    }
+
+    .reset-btn:hover {
+      color: var(--text-primary);
+      background-color: var(--bg-panel);
+    }
+
+    .price-total {
+      font-size: clamp(28px, 4vw, 36px);
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .price-subline {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+    }
+
+    .paket-badge {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 10px;
+      background-color: rgba(46, 184, 114, 0.14);
+      border: 1px solid rgba(46, 184, 114, 0.45);
+      border-radius: var(--radius-sm);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #6FE3A5;
+      margin-bottom: 12px;
+    }
+
+    .paket-badge.is-visible {
+      display: flex;
+    }
+
+    .summary-list {
+      margin: 0;
+      padding: 10px 0 0;
+      list-style: none;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .summary-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .summary-list li strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Form Fields */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 540px) {
+      .form-grid-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .field label {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .field input {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      background-color: var(--bg-base);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      color: var(--text-primary);
+      font-size: 15px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .field input::placeholder {
+      color: #66707A;
+    }
+
+    .field input:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(245, 183, 0, 0.2);
+    }
+
+    .field input.is-invalid {
+      border-color: var(--danger);
+      box-shadow: 0 0 0 2px rgba(224, 82, 82, 0.22);
+    }
+
+    .field-hint {
+      font-size: 12px;
+      color: var(--steel);
+      min-height: 16px;
+    }
+
+    .field-hint.is-warn {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .field-hint.is-error {
+      color: #F28B82;
+      font-weight: 600;
+    }
+
+    /* Photo upload */
+    .upload-box {
+      border: 1px dashed var(--border-strong);
+      background-color: var(--bg-elevated);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .upload-trigger {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 44px;
+      cursor: pointer;
+      color: var(--text-primary);
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    .upload-trigger-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .upload-trigger .icon {
+      color: var(--accent);
+    }
+
+    .upload-badge {
+      font-size: 11.5px;
+      padding: 3px 8px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .upload-input {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .photo-previews {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .photo-previews:empty {
+      display: none;
+    }
+
+    .photo-thumb {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-base);
+    }
+
+    .photo-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .photo-remove {
+      position: absolute;
+      top: 4px;
+      right: 4px;
+      width: 28px;
+      height: 28px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: rgba(14, 16, 18, 0.88);
+      color: var(--text-primary);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      padding: 0;
+    }
+
+    .calc-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .calc-actions-secondary {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 420px) {
+      .calc-actions-secondary {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .form-feedback {
+      font-size: 12.5px;
+      color: #F28B82;
+      min-height: 18px;
+      font-weight: 600;
+    }
+
+    /* Before / After Slider */
+    .ba-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .ba-layout {
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+        gap: 32px;
+      }
+    }
+
+    .ba-frame {
+      position: relative;
+      aspect-ratio: 1100 / 821;
+      width: 100%;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-strong);
+      background: linear-gradient(135deg, #171B20 0%, #0E1012 100%);
+      user-select: none;
+      touch-action: pan-y;
+    }
+
+    .ba-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+    }
+
+    .ba-before-wrap {
+      position: absolute;
+      inset: 0;
+      clip-path: inset(0 50% 0 0);
+      pointer-events: none;
+    }
+
+    .ba-label {
+      position: absolute;
+      top: 12px;
+      padding: 5px 10px;
+      background: rgba(14, 16, 18, 0.88);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .ba-label-before {
+      left: 12px;
+    }
+
+    .ba-label-after {
+      right: 12px;
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .ba-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      background-color: var(--accent);
+      transform: translateX(-50%);
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    .ba-handle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      color: #0E1012;
+      border: 2px solid #0E1012;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+      pointer-events: none;
+    }
+
+    .ba-range {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      opacity: 0;
+      cursor: ew-resize;
+      z-index: 5;
+      touch-action: none;
+    }
+
+    .ba-caption {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .ba-specs {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .ba-specs h3 {
+      margin: 0;
+      font-size: 20px;
+      color: var(--text-primary);
+    }
+
+    .check-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .check-list .icon {
+      color: var(--accent);
+      margin-top: 2px;
+    }
+
+    /* Leasing Check */
+    .leasing-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    @media (min-width: 960px) {
+      .leasing-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, 0.95fr);
+      }
+    }
+
+    .compare-card {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .compare-card.is-winner {
+      border-color: var(--accent);
+      box-shadow: inset 0 3px 0 var(--accent);
+    }
+
+    .compare-card.is-muted {
+      background-color: var(--bg-base);
+      border-color: var(--border);
+    }
+
+    .compare-kicker {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .compare-card.is-muted .compare-kicker {
+      color: var(--steel);
+    }
+
+    .compare-price {
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1.1;
+      margin: 6px 0 4px;
+      color: var(--text-primary);
+    }
+
+    .compare-card.is-winner .compare-price {
+      color: var(--accent);
+    }
+
+    .compare-sub {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+
+    .interior-card {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: linear-gradient(145deg, #1B1F23, #0E1012);
+      min-height: 240px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .interior-card img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.78;
+    }
+
+    .interior-card.is-fallback img {
+      display: none;
+    }
+
+    .interior-overlay {
+      position: relative;
+      z-index: 1;
+      padding: 16px;
+      background: linear-gradient(180deg, rgba(14, 16, 18, 0) 0%, rgba(14, 16, 18, 0.92) 70%);
+    }
+
+    .interior-overlay strong {
+      display: block;
+      font-size: 14px;
+      color: var(--text-primary);
+      margin-bottom: 2px;
+    }
+
+    .interior-overlay span {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    /* Steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 640px) {
+      .steps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .steps-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .step-card {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .step-num {
+      font-size: 28px;
+      line-height: 1;
+      color: var(--accent);
+    }
+
+    .step-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .step-text {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    /* Reviews */
+    .reviews-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .rating-summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .stars-row {
+      display: inline-flex;
+      gap: 2px;
+      color: var(--accent);
+    }
+
+    .demo-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--steel);
+      border: 1px solid var(--border);
+      padding: 4px 8px;
+      border-radius: var(--radius-sm);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 768px) {
+      .reviews-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .review-card {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .review-quote {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-primary);
+      line-height: 1.55;
+    }
+
+    .review-author {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .review-author strong {
+      color: var(--text-primary);
+      display: block;
+    }
+
+    /* Guarantee & Trust */
+    .trust-box-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 900px) {
+      .trust-box-grid {
+        grid-template-columns: 1.25fr 0.95fr;
+      }
+    }
+
+    .gvo-panel {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .badge-wall {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .badge-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 10px;
+      background-color: var(--bg-base);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .badge-item .icon {
+      color: var(--accent);
+    }
+
+    .payment-panel {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .payment-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .payment-chip {
+      padding: 7px 11px;
+      background-color: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    /* Area & Directions */
+    .anfahrt-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 900px) {
+      .anfahrt-grid {
+        grid-template-columns: 1fr 1.15fr;
+      }
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+      font-size: 14px;
+    }
+
+    .hours-table tr {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hours-table td {
+      padding: 10px 8px;
+      color: var(--text-secondary);
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .hours-table tr.is-today {
+      background-color: var(--accent-dim);
+    }
+
+    .hours-table tr.is-today td {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .area-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .area-chip {
+      padding: 6px 10px;
+      background-color: var(--bg-base);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .map-card {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .map-preview {
+      position: relative;
+      background-color: #111519;
+      border-bottom: 1px solid var(--border);
+      min-height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .map-preview svg {
+      width: 100%;
+      height: 220px;
+      display: block;
+    }
+
+    .map-card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .map-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .dsgvo-note {
+      font-size: 12px;
+      color: var(--steel);
+    }
+
+    /* B2B / Gutscheine Strip */
+    .utility-strip {
+      background-color: var(--bg-panel);
+      border-bottom: 1px solid var(--border);
+      padding-block: 16px;
+    }
+
+    .utility-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .utility-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .utility-item {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .utility-item strong {
+      color: var(--text-primary);
+    }
+
+    .utility-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--accent);
+      font-weight: 700;
+      min-height: 44px;
+      padding: 0 8px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 900px;
+    }
+
+    .faq-item {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-item[open] {
+      border-color: var(--border-strong);
+    }
+
+    .faq-summary {
+      list-style: none;
+      cursor: pointer;
+      min-height: 54px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--text-primary);
+    }
+
+    .faq-summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-chevron {
+      color: var(--accent);
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item[open] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      padding: 0 18px 16px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      border-top: 1px solid rgba(42, 48, 54, 0.55);
+      padding-top: 12px;
+    }
+
+    /* Final CTA */
+    .final-cta {
+      background:
+        linear-gradient(180deg, #15181B 0%, #0E1012 100%);
+      padding-block: 52px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .final-cta-box {
+      background-color: var(--bg-panel);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    @media (min-width: 860px) {
+      .final-cta-box {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 32px;
+      }
+    }
+
+    .final-cta-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: #0B0D0F;
+      padding-block: 36px 28px;
+      color: var(--text-secondary);
+      font-size: 13.5px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1.3fr 1fr 1fr;
+      }
+    }
+
+    .footer-heading {
+      margin: 0 0 10px;
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-primary);
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .footer-links a,
+    .footer-legal-btn {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      background: transparent;
+      border: none;
+      padding: 0;
+      color: var(--text-secondary);
+      cursor: pointer;
+      font-size: 13.5px;
+      text-align: left;
+    }
+
+    .footer-links a:hover,
+    .footer-legal-btn:hover {
+      color: var(--accent);
+    }
+
+    .footer-bottom {
+      padding-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12.5px;
+      color: var(--steel);
+    }
+
+    @media (min-width: 768px) {
+      .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    /* Mobile Sticky Bar */
+    .mobile-sticky-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      background-color: rgba(14, 16, 18, 0.97);
+      border-top: 1px solid var(--border-strong);
+      padding: 8px 10px calc(8px + env(safe-area-inset-bottom));
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      transform: translateY(110%);
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+
+    .mobile-sticky-bar.is-visible {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    @media (min-width: 768px) {
+      .mobile-sticky-bar {
+        display: none;
+      }
+    }
+
+    .sticky-btn {
+      min-height: 46px;
+      padding: 6px 6px;
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      font-size: 12.5px;
+      font-weight: 700;
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-panel);
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+
+    .sticky-btn.is-accent {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #0E1012;
+    }
+
+    /* Desktop Floating WhatsApp */
+    .desktop-wa-float {
+      display: none;
+    }
+
+    @media (min-width: 768px) {
+      .desktop-wa-float {
+        position: fixed;
+        right: 22px;
+        bottom: 22px;
+        z-index: 45;
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        min-height: 48px;
+        padding: 10px 16px;
+        background-color: var(--bg-panel);
+        border: 1px solid var(--accent);
+        color: var(--text-primary);
+        border-radius: var(--radius-md);
+        font-size: 14px;
+        font-weight: 700;
+        box-shadow: var(--shadow-card);
+        opacity: 0;
+        transform: translateY(12px);
+        pointer-events: none;
+        transition: opacity 0.25s ease, transform 0.25s ease, background-color 0.2s ease;
+      }
+
+      .desktop-wa-float.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+      }
+
+      .desktop-wa-float:hover {
+        background-color: var(--accent);
+        color: #0E1012;
+      }
+
+      .desktop-wa-float .icon {
+        color: var(--accent);
+      }
+
+      .desktop-wa-float:hover .icon {
+        color: #0E1012;
+      }
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(76px + env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(16px);
+      z-index: 70;
+      background-color: var(--bg-panel);
+      border: 1px solid var(--accent);
+      color: var(--text-primary);
+      padding: 11px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: var(--shadow-card);
+      opacity: 0;
+      pointer-events: none;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (min-width: 768px) {
+      .toast {
+        bottom: 24px;
+      }
+    }
+
+    /* Legal Modal */
+    dialog.legal-dialog {
+      background-color: var(--bg-panel);
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      border-top: 3px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 0;
+      width: min(560px, calc(100vw - 24px));
+      max-height: 85vh;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.65);
+    }
+
+    dialog.legal-dialog::backdrop {
+      background-color: rgba(8, 10, 12, 0.78);
+    }
+
+    .dialog-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .dialog-head h3 {
+      margin: 0;
+      font-size: 18px;
+    }
+
+    .dialog-close {
+      width: 44px;
+      height: 44px;
+      background: var(--bg-base);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      color: var(--text-primary);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    .dialog-body {
+      padding: 20px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      overflow-y: auto;
+    }
+
+    .dialog-body p {
+      margin: 0 0 12px;
+    }
+
+    .dialog-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-banner">
+    <strong>Demo-Entwurf</strong> · Ihr Logo, Ihre Preise, Ihre Bewertungen
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon icon-lg" viewBox="0 0 24 24">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name condensed" data-cfg="name">EIFELWERK</span>
+          <span class="brand-sub" data-cfg="subline">Kfz-Meisterbetrieb · Mayen</span>
+        </span>
+      </a>
+
+      <div class="header-status" aria-live="polite">
+        <span class="status-dot" id="header-status-dot"></span>
+        <span id="header-status-text">Öffnungszeiten werden geladen…</span>
+      </div>
+
+      <nav class="header-actions" aria-label="Schnellzugriff">
+        <a href="#leistungen" class="header-nav-link">Leistungen</a>
+        <a href="#rechner" class="header-nav-link">Preisrechner</a>
+        <a href="#anfahrt" class="header-nav-link">Anfahrt</a>
+        <a href="tel:+492651000000" class="btn btn-primary btn-call-compact" data-cfg-phone-link>
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>Anrufen</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="mobile-status-strip">
+    <span class="mobile-status-left">
+      <span class="status-dot" id="mobile-status-dot"></span>
+      <span id="mobile-status-text">Öffnungszeiten…</span>
+    </span>
+    <span class="tabular" data-cfg="city">56727 Mayen</span>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-media" id="hero-media">
+        <img src="img/hero.jpg" alt="Fahrzeug auf der Hebebühne in der Eifelwerk Kfz-Meisterwerkstatt in Mayen" width="1600" height="893" fetchpriority="high" decoding="async" onerror="this.parentElement.classList.add('is-fallback')">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-grid-accent" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-kicker">
+          <span>Meisterbetrieb &amp; Fahrzeugpflege · 56727 Mayen</span>
+        </div>
+        <h1 class="condensed">Klare Diagnose. Feste Preise. Werkstatt in Mayen.</h1>
+        <p class="hero-subline">
+          Nahe der A48 erledigen wir Inspektion, Bremsen, Unfallschäden und Keramikversiegelung – termintreu und mit klarem Kostenvoranschlag.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#rechner" class="btn btn-primary">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="4" y="2" width="16" height="20" rx="2"/>
+              <line x1="8" y1="6" x2="16" y2="6"/>
+              <line x1="8" y1="10" x2="10" y2="10"/>
+              <line x1="14" y1="10" x2="16" y2="10"/>
+              <line x1="8" y1="14" x2="10" y2="14"/>
+              <line x1="14" y1="14" x2="16" y2="14"/>
+              <line x1="8" y1="18" x2="16" y2="18"/>
+            </svg>
+            <span>Preis berechnen &amp; Termin anfragen</span>
+          </a>
+          <a href="https://wa.me/4915112345678" target="_blank" rel="noopener" class="btn btn-secondary" data-cfg-wa-quick>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            <span>WhatsApp schreiben</span>
+          </a>
+        </div>
+        <p class="hero-wa-note">Antwort per WhatsApp meist innerhalb von 30 Min. (Mo–Sa)</p>
+
+        <div class="trust-strip" aria-label="Vertrauensmerkmale">
+          <span class="trust-pill">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Meisterbetrieb
+          </span>
+          <span class="trust-pill">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Herstellergarantie bleibt (GVO)
+          </span>
+          <span class="trust-pill">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg>
+            HU/AU im Haus
+          </span>
+          <span class="trust-pill">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            Zahlung erst bei Abholung
+          </span>
+          <span class="trust-pill">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+            Aufpreise nur nach Ihrer Freigabe
+          </span>
+          <span class="trust-pill">
+            <svg class="icon icon-sm icon-star" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <span class="tabular">4,9</span> Google (Demo)
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FACT BAR -->
+    <section class="fact-bar" aria-label="Kernvorteile">
+      <div class="container">
+        <div class="fact-grid">
+          <div class="fact-item">
+            <span class="fact-value condensed tabular">Termin in 48 h</span>
+            <span class="fact-label">Feste Zeitfenster für dringende Fälle &amp; HU</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-value condensed">Festpreis vorab</span>
+            <span class="fact-label">Sie sehen Ihren Preisrahmen vor der Anfrage</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-value condensed">Ersatzwagen</span>
+            <span class="fact-label">Gepflegter Werkstattersatzwagen bei Ihrem Termin</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-value condensed tabular">Hol- &amp; Bringservice</span>
+            <span class="fact-label">Mayen + 15 km Umkreis nach Absprache</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEISTUNGEN -->
+    <section class="section" id="leistungen">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Werkstatt &amp; Aufbereitung</span>
+          <h2 class="section-title condensed">Unsere Leistungen mit klarem Preisrahmen</h2>
+          <p class="section-desc">
+            Transparente Richtpreise für Rheinland-Pfalz (Basis Kompaktklasse). Klicken Sie auf „In den Rechner“, um Ihren genauen Fahrzeugtyp zu wählen.
+          </p>
+        </div>
+
+        <div class="services-swipe-hint" aria-hidden="true"><span>Wischen →</span></div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-meta-row">
+                <span class="service-icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </span>
+                <span class="service-price-tag tabular">ab 179 €</span>
+              </div>
+              <h3 class="service-title">Inspektion nach Herstellervorgabe</h3>
+              <p class="service-desc">Sie behalten Ihre volle Herstellergarantie inklusive digitalem Serviceheft-Eintrag, zahlen aber faire Meisterwerkstatt-Preise.</p>
+            </div>
+            <div class="service-bottom">
+              <span class="service-duration">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Dauer ca. 2–3 h
+              </span>
+              <button type="button" class="btn btn-secondary js-add-service" data-services="inspektion">
+                <span>In den Rechner</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-meta-row">
+                <span class="service-icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                </span>
+                <span class="service-price-tag tabular">159 €</span>
+              </div>
+              <h3 class="service-title">HU/AU mit Prüfer im Haus</h3>
+              <p class="service-desc">Wir prüfen Ihr Fahrzeug vorab auf Mängel und erledigen die Hauptuntersuchung direkt bei uns – so sparen Sie sich einen zweiten Weg.</p>
+            </div>
+            <div class="service-bottom">
+              <span class="service-duration">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Abholung am selben Tag
+              </span>
+              <button type="button" class="btn btn-secondary js-add-service" data-services="huau">
+                <span>In den Rechner</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-meta-row">
+                <span class="service-icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="9"/><line x1="4.93" y1="19.07" x2="9.88" y2="14.12"/><line x1="19.07" y1="19.07" x2="14.12" y2="14.12"/></svg>
+                </span>
+                <span class="service-price-tag tabular">ab 35 €</span>
+              </div>
+              <h3 class="service-title">Reifenservice &amp; Einlagerung</h3>
+              <p class="service-desc">Ihre Räder wechseln wir zügig inklusive Auswuchten und RDKS-Check und lagern sie bis zur nächsten Saison sauber und trocken ein.</p>
+            </div>
+            <div class="service-bottom">
+              <span class="service-duration">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Dauer ca. 30–60 Min.
+              </span>
+              <button type="button" class="btn btn-secondary js-add-service" data-services="raederwechsel">
+                <span>In den Rechner</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-meta-row">
+                <span class="service-icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><line x1="12" y1="2" x2="12" y2="22"/><path d="M17 5l-5 5-5-5"/><path d="M17 19l-5-5-5 5"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M5 7l5 5-5 5"/><path d="M19 7l-5 5 5 5"/></svg>
+                </span>
+                <span class="service-price-tag tabular">ab 109 €</span>
+              </div>
+              <h3 class="service-title">Klimaservice</h3>
+              <p class="service-desc">Frisches Kältemittel, Dichtheitsprüfung und Desinfektion sorgen für freie Sicht im Winter und kühle, geruchsfreie Luft im Sommer.</p>
+            </div>
+            <div class="service-bottom">
+              <span class="service-duration">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Dauer ca. 1 h
+              </span>
+              <button type="button" class="btn btn-secondary js-add-service" data-services="klima">
+                <span>In den Rechner</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-meta-row">
+                <span class="service-icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M18.36 5.64a9 9 0 0 1 0 12.72"/></svg>
+                </span>
+                <span class="service-price-tag tabular">ab 249 €</span>
+              </div>
+              <h3 class="service-title">Bremsen (Beläge &amp; Scheiben)</h3>
+              <p class="service-desc">Mit geprüften Markenkomponenten und exakter Bremsflüssigkeitswartung sichern wir kurze Bremswege im Stadtverkehr und auf der Autobahn.</p>
+            </div>
+            <div class="service-bottom">
+              <span class="service-duration">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Dauer ca. 1,5–2,5 h
+              </span>
+              <button type="button" class="btn btn-secondary js-add-service" data-services="bremsen">
+                <span>In den Rechner</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-meta-row">
+                <span class="service-icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                </span>
+                <span class="service-price-tag tabular">ab 89 €</span>
+              </div>
+              <h3 class="service-title">Unfall &amp; Smart Repair</h3>
+              <p class="service-desc">Nach einem Schaden setzen wir Karosserie und Lack fachgerecht instand und übernehmen auf Wunsch die Abstimmung mit Ihrer Versicherung.</p>
+            </div>
+            <div class="service-bottom">
+              <span class="service-duration">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Abholung am selben Tag
+              </span>
+              <button type="button" class="btn btn-secondary js-add-service" data-services="smartrepair">
+                <span>In den Rechner</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-meta-row">
+                <span class="service-icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M5 17h14v-5l-2-5H7l-2 5v5z"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/></svg>
+                </span>
+                <span class="service-price-tag tabular">ab 149 €</span>
+              </div>
+              <h3 class="service-title">Innen- &amp; Außenaufbereitung</h3>
+              <p class="service-desc">Gründliche Reinigung von Polstern, Kunststoffen und Lack entfernt Gebrauchsspuren spürbar – ideal für den Alltag, vor dem Verkauf oder bei Leasingrückgabe.</p>
+            </div>
+            <div class="service-bottom">
+              <span class="service-duration">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Dauer ca. 3–5 h
+              </span>
+              <button type="button" class="btn btn-secondary js-add-service" data-services="innen,aussen">
+                <span>In den Rechner</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-meta-row">
+                <span class="service-icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                </span>
+                <span class="service-price-tag tabular">ab 790 €</span>
+              </div>
+              <h3 class="service-title">Keramikversiegelung</h3>
+              <p class="service-desc">Die gehärtete Schutzschicht weist Schmutz, Streusalz und UV-Strahlung dauerhaft ab und erleichtert Ihnen jede künftige Fahrzeugwäsche.</p>
+            </div>
+            <div class="service-bottom">
+              <span class="service-duration">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Dauer ca. 2–3 Werktage
+              </span>
+              <button type="button" class="btn btn-secondary js-add-service" data-services="keramik">
+                <span>In den Rechner</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREISRECHNER -->
+    <section class="section section-alt" id="rechner">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Kostenrechner &amp; Terminanfrage</span>
+          <h2 class="section-title condensed">Preis sehen, bevor Sie anfragen</h2>
+          <p class="section-desc">
+            Ohne Anmeldung, ohne versteckte Kosten. Ab 2 gewählten Leistungen erhalten Sie automatisch 5 % Paketvorteil.
+          </p>
+        </div>
+
+        <div class="calc-shell">
+          <div class="calc-panel">
+            <!-- Step 1 -->
+            <div class="calc-step">
+              <h3 class="step-label">
+                <span class="step-badge tabular">1</span>
+                <span>Fahrzeugklasse wählen</span>
+              </h3>
+              <div class="class-grid" id="calc-classes" role="radiogroup" aria-label="Fahrzeugklasse">
+                <!-- Rendered/bound in JS -->
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="calc-step">
+              <h3 class="step-label">
+                <span class="step-badge tabular">2</span>
+                <span>Leistungen kombinieren (Mehrfachauswahl)</span>
+              </h3>
+              <div class="chips-grid" id="calc-services">
+                <!-- Rendered in JS -->
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="calc-step">
+              <h3 class="step-label">
+                <span class="step-badge tabular">3</span>
+                <span>Zusatzoptionen</span>
+              </h3>
+              <div class="options-grid" id="calc-options">
+                <!-- Rendered in JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Summary + Form -->
+          <div class="calc-summary-sticky">
+            <div class="price-box" aria-live="polite">
+              <div class="price-box-head">
+                <span class="price-box-kicker">Ihre Kostenschätzung</span>
+                <button type="button" class="reset-btn" id="calc-reset">Auswahl zurücksetzen</button>
+              </div>
+              <div class="price-total tabular" id="calc-total">0 €</div>
+              <div class="price-subline" id="calc-subline">inkl. MwSt. · verbindlicher Festpreis nach Fahrzeugcheck</div>
+              <div class="paket-badge" id="calc-paket-badge">
+                <span>Paketvorteil (5 % ab 2 Leistungen)</span>
+                <span class="tabular" id="calc-savings">Sie sparen 0 €</span>
+              </div>
+              <ul class="summary-list" id="calc-summary-list">
+                <li><span>Noch keine Leistung gewählt</span><strong class="tabular">—</strong></li>
+              </ul>
+            </div>
+
+            <form class="calc-panel" id="booking-form" novalidate>
+              <h3 class="step-label" style="margin-bottom: 14px;">
+                <span class="step-badge tabular">4</span>
+                <span>Fahrzeugdaten &amp; Termin anfragen</span>
+              </h3>
+
+              <div class="form-grid">
+                <div class="form-grid form-grid-2">
+                  <div class="field">
+                    <label for="f-name">Ihr Name *</label>
+                    <input type="text" id="f-name" name="name" autocomplete="name" placeholder="z. B. Thomas Weber" required>
+                  </div>
+                  <div class="field">
+                    <label for="f-phone">Telefon / WhatsApp *</label>
+                    <input type="tel" id="f-phone" name="phone" autocomplete="tel" placeholder="z. B. 0151 12345678" required>
+                  </div>
+                </div>
+
+                <div class="form-grid form-grid-2">
+                  <div class="field">
+                    <label for="f-model">Kennzeichen oder Modell</label>
+                    <input type="text" id="f-model" name="model" placeholder="z. B. MYK-EW 42 oder VW Golf 8">
+                  </div>
+                  <div class="field">
+                    <label for="f-date">Wunschtermin (Mo–Sa)</label>
+                    <input type="date" id="f-date" name="date">
+                    <span class="field-hint" id="f-date-hint">Frühestens ab morgen</span>
+                  </div>
+                </div>
+
+                <div class="upload-box">
+                  <label class="upload-trigger" for="f-photos">
+                    <span class="upload-trigger-left">
+                      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                        <circle cx="12" cy="13" r="4"/>
+                      </svg>
+                      <span>Fotos anhängen (Schaden / Fahrzeugschein)</span>
+                    </span>
+                    <span class="upload-badge tabular" id="photo-count-badge">Optional</span>
+                  </label>
+                  <input class="upload-input" type="file" id="f-photos" accept="image/*" capture="environment" multiple>
+                  <div class="photo-previews" id="photo-previews"></div>
+                </div>
+
+                <div class="form-feedback" id="form-feedback" role="alert"></div>
+
+                <div class="calc-actions">
+                  <button type="button" class="btn btn-primary" id="btn-whatsapp">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                    </svg>
+                    <span>Per WhatsApp anfragen</span>
+                  </button>
+                  <div class="calc-actions-secondary">
+                    <button type="button" class="btn btn-secondary" id="btn-telegram">
+                      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <line x1="22" y1="2" x2="11" y2="13"/>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                      </svg>
+                      <span>Per Telegram</span>
+                    </button>
+                    <button type="button" class="btn btn-ghost" id="btn-callback">
+                      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                      </svg>
+                      <span>Rückruf anfordern</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VORHER / NACHHER -->
+    <section class="section" id="vorher-nachher">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Ergebnis im direkten Vergleich</span>
+          <h2 class="section-title condensed">Vorher / Nachher: Lackkorrektur &amp; Versiegelung</h2>
+          <p class="section-desc">
+            Ziehen Sie den Regler mit dem Finger oder der Maus, um Waschkratzer und Grauschleier mit dem versiegelten Finish zu vergleichen.
+          </p>
+        </div>
+
+        <div class="ba-layout">
+          <div>
+            <div class="ba-frame" id="ba-frame">
+              <img class="ba-img" src="img/after.jpg" alt="Polierter und keramikversiegelter Lack nach der Aufbereitung" width="1100" height="821" loading="lazy" decoding="async">
+              <div class="ba-before-wrap" id="ba-before-wrap">
+                <img class="ba-img" src="img/before.jpg" alt="Fahrzeuglack mit Waschkratzern und Hologrammen vor der Aufbereitung" width="1100" height="821" loading="lazy" decoding="async">
+              </div>
+              <span class="ba-label ba-label-before">Vorher</span>
+              <span class="ba-label ba-label-after">Nachher</span>
+              <div class="ba-divider" id="ba-divider" aria-hidden="true">
+                <div class="ba-handle">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <polyline points="15 18 9 12 15 6"/>
+                    <polyline points="9 18 3 12 9 6" opacity="0"/>
+                    <path d="M8 9l-3 3 3 3M16 9l3 3-3 3"/>
+                  </svg>
+                </div>
+              </div>
+              <input class="ba-range" id="ba-range" type="range" min="0" max="100" value="50" aria-label="Vorher-Nachher-Vergleich in Prozent">
+            </div>
+            <div class="ba-caption">
+              <span>Lackkorrektur + Keramikversiegelung · Limousine, dunkelblau (Demo)</span>
+            </div>
+          </div>
+
+          <div class="ba-specs">
+            <h3 class="condensed">Was bei uns im Studio passiert</h3>
+            <ul class="check-list">
+              <li>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Schonende Handwäsche, Flugrostentfernung und Lackknete als Basis</span>
+              </li>
+              <li>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Mehrstufige Defektkorrektur unter speziellem Inspektionslicht</span>
+              </li>
+              <li>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Keramikversiegelung für dauerhaften Tiefenglanz und Schutz gegen Streusalz</span>
+              </li>
+              <li>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Unverbindliche Lacksichtung direkt vor Ort in Mayen</span>
+              </li>
+            </ul>
+            <button type="button" class="btn btn-primary js-add-service" data-services="aussen,keramik">
+              <span>Aufbereitung &amp; Keramik berechnen</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEASINGRUECKGABE-CHECK -->
+    <section class="section section-alt" id="leasing-check">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Wirtschaftlich sinnvoll vor Abgabe</span>
+          <h2 class="section-title condensed">Leasingrückgabe-Check: Sparen statt nachzahlen</h2>
+          <p class="section-desc">
+            Kleine Kratzer, matte Stellen und Alltagsspuren im Innenraum kosten bei der Leasingrückgabe oft ein Vielfaches unserer Aufbereitung.
+          </p>
+        </div>
+
+        <div class="leasing-grid">
+          <div class="compare-card is-winner">
+            <div>
+              <span class="compare-kicker">Eifelwerk Vorab-Paket</span>
+              <div class="compare-price tabular">ca. 390 €</div>
+              <div class="compare-sub">Aufbereitung + Smart Repair vorab (Richtwert inkl. Paketvorteil)</div>
+              <ul class="check-list">
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Gründliche Innenaufbereitung inkl. Polster &amp; Cockpit</span>
+                </li>
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Außenaufbereitung + Glanzpolitur gegen Waschkratzer</span>
+                </li>
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Smart Repair für typische Parkrempler &amp; kleine Dellen</span>
+                </li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-primary js-add-service" data-services="innen,aussen,smartrepair">
+              <span>Leasing-Paket in den Rechner laden</span>
+            </button>
+          </div>
+
+          <div class="compare-card is-muted">
+            <div>
+              <span class="compare-kicker">Nachbelastung des Leasinggebers</span>
+              <div class="compare-price tabular">oft 800 – 1.500 €</div>
+              <div class="compare-sub">Typischer Minderwertansatz bei unaufbereiteten Fahrzeugen</div>
+              <ul class="check-list">
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                  <span>Hohe Pauschalen für Lackkratzer und verschmutzte Sitze</span>
+                </li>
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                  <span>Abrechnung nach teuren Hersteller-Stundensätzen</span>
+                </li>
+                <li>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                  <span>Nach der Rückgabe kein Einfluss mehr auf die Kosten</span>
+                </li>
+              </ul>
+            </div>
+            <a href="#rechner" class="btn btn-secondary">
+              <span>Eigenes Paket im Rechner prüfen</span>
+            </a>
+          </div>
+
+          <div class="interior-card" id="interior-card">
+            <img src="img/interior.jpg" alt="Gründliche Leder- und Innenraumaufbereitung bei Eifelwerk in Mayen" width="1100" height="821" loading="lazy" decoding="async" onerror="this.parentElement.classList.add('is-fallback')">
+            <div class="interior-overlay">
+              <strong>Innenraum &amp; Lederpflege im Detail</strong>
+              <span>Saubere Übergabe ohne Gerüche, Flecken oder stumpfe Oberflächen.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SO LAEUFT IHR TERMIN -->
+    <section class="section" id="ablauf">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Klarer Ablauf</span>
+          <h2 class="section-title condensed">So läuft Ihr Termin</h2>
+          <p class="section-desc">
+            Von der Anfrage bis zur Schlüsselübergabe wissen Sie jederzeit, was gemacht wird und was es kostet.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num condensed tabular">01</span>
+            <h3 class="step-title">Anfrage stellen</h3>
+            <p class="step-text">Sie buchen Ihren Termin über den Preisrechner oder per WhatsApp und schildern kurz Ihr Anliegen – gern mit Foto.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num condensed tabular">02</span>
+            <h3 class="step-title">Fahrzeug abgeben</h3>
+            <p class="step-text">Sie bringen Ihren Wagen nach 56727 Mayen oder nutzen nach Absprache unseren Hol- und Bringservice.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num condensed tabular">03</span>
+            <h3 class="step-title">Prüfung &amp; Kostencheck</h3>
+            <p class="step-text">Wir sichten Ihr Fahrzeug und stimmen eventuelle Zusatzarbeiten immer vorab mit klarem Preis mit Ihnen ab.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num condensed tabular">04</span>
+            <h3 class="step-title">Ausführung &amp; Übergabe</h3>
+            <p class="step-text">Unsere Meister und Aufbereiter erledigen Wartung oder Pflege termingerecht. Sie holen Ihr Fahrzeug geprüft ab – Zahlung erst bei Abholung.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEWERTUNGEN -->
+    <section class="section section-alt" id="bewertungen">
+      <div class="container">
+        <div class="reviews-header">
+          <div class="section-head" style="margin-bottom: 0;">
+            <span class="section-kicker">Kundenstimmen aus der Region</span>
+            <h2 class="section-title condensed">Was Fahrer aus Mayen &amp; Eifel sagen</h2>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px;">
+            <div class="rating-summary">
+              <span class="stars-row" aria-hidden="true">
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </span>
+              <span class="tabular">4,9 von 5 · 127 Google-Bewertungen (Beispiel)</span>
+            </div>
+            <span class="demo-tag">Beispielbewertungen (Demo)</span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="stars-row" style="margin-bottom: 10px;" aria-label="5 von 5 Sternen">
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="review-quote">„Inspektion und Bremsen beim Tiguan exakt wie im Rechner angekündigt. Eintrag im digitalen Serviceheft war direkt erledigt, Ersatzwagen stand morgens bereit.“</p>
+            </div>
+            <div class="review-author">
+              <div><strong>Markus K. · Mayen</strong><span>Inspektion &amp; Bremsen</span></div>
+              <span class="demo-tag">Beispiel</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="stars-row" style="margin-bottom: 10px;" aria-label="5 von 5 Sternen">
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="review-quote">„Vor der Leasingrückgabe kurz ein Foto vom Kratzer per WhatsApp geschickt, zwei Tage später aufbereitet und ohne einen Cent Nachzahlung beim Autohaus abgegeben.“</p>
+            </div>
+            <div class="review-author">
+              <div><strong>Sabine L. · Mendig</strong><span>Leasing-Aufbereitung</span></div>
+              <span class="demo-tag">Beispiel</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="stars-row" style="margin-bottom: 10px;" aria-label="5 von 5 Sternen">
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <svg class="icon icon-sm icon-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <p class="review-quote">„HU/AU und Klimaservice an einem Vormittag erledigt. Sehr faire Kommunikation – ein defektes Wischerblatt wurde vorab kurz telefonisch abgestimmt.“</p>
+            </div>
+            <div class="review-author">
+              <div><strong>Jörg H. · Polch</strong><span>HU/AU &amp; Klimaservice</span></div>
+              <span class="demo-tag">Beispiel</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GARANTIE & VERTRAUEN -->
+    <section class="section" id="garantie">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Rechtssicherheit &amp; Meisterqualität</span>
+          <h2 class="section-title condensed">Ihre Herstellergarantie bleibt erhalten</h2>
+        </div>
+
+        <div class="trust-box-grid">
+          <div class="gvo-panel">
+            <p style="margin: 0; color: var(--text-primary); font-weight: 600;">
+              Wartung nach Herstellervorgabe mit Originalteilen bzw. Teilen gleicher Qualität (EU-GVO 461/2010).
+            </p>
+            <p style="margin: 0; font-size: 14px; color: var(--text-secondary);">
+              Auch bei Neuwagen und Leasingfahrzeugen bleibt Ihre volle Werksgarantie bestehen. Wir dokumentieren jeden Service nach Vorgabe und pflegen digitale Servicehefte direkt ein.
+            </p>
+            <div class="badge-wall">
+              <span class="badge-item">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                Meisterbetrieb
+              </span>
+              <span class="badge-item">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                Herstellergarantie bleibt (GVO)
+              </span>
+              <span class="badge-item">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                Digitales Serviceheft
+              </span>
+              <span class="badge-item">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg>
+                HU/AU im Haus
+              </span>
+              <span class="badge-item">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+                Zahlung erst bei Abholung
+              </span>
+              <span class="badge-item">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3z"/></svg>
+                Aufpreise nur nach Ihrer Freigabe
+              </span>
+            </div>
+            <div style="font-size: 12.5px; color: var(--steel);">
+              Kfz-Innung Mittelrhein (Platzhalter für Ihren Innungsbetrieb)
+            </div>
+          </div>
+
+          <div class="payment-panel">
+            <div>
+              <h3 class="condensed" style="margin: 0 0 8px; font-size: 20px;">Bequeme Zahlung bei Abholung</h3>
+              <p style="margin: 0 0 16px; font-size: 14px; color: var(--text-secondary);">
+                Keine Vorkasse bei der Terminbuchung. Sie zahlen erst bei Fahrzeugübergabe – privat oder für Ihren Fuhrpark.
+              </p>
+              <div class="payment-chips">
+                <span class="payment-chip">EC-Karte</span>
+                <span class="payment-chip">Kreditkarte</span>
+                <span class="payment-chip">Apple Pay</span>
+                <span class="payment-chip">Google Pay</span>
+                <span class="payment-chip">Bar</span>
+                <span class="payment-chip">Rechnung für Firmen</span>
+              </div>
+            </div>
+            <a href="#rechner" class="btn btn-secondary">
+              <span>Unverbindlich Preis berechnen</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EINZUGSGEBIET & ANFAHRT -->
+    <section class="section section-alt" id="anfahrt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Standort &amp; Öffnungszeiten</span>
+          <h2 class="section-title condensed">Ihr Weg zu uns nach 56727 Mayen</h2>
+          <p class="section-desc">
+            Zentral gelegen in Mayen und über die A48 schnell erreichbar – für Privatkunden und Pendler aus der gesamten Region.
+          </p>
+        </div>
+
+        <div class="anfahrt-grid">
+          <div class="calc-panel">
+            <h3 class="condensed" style="margin: 0 0 6px; font-size: 19px;">Einzugsgebiet</h3>
+            <p style="margin: 0; font-size: 14px; color: var(--text-secondary);">
+              Kurze Anfahrt aus der Vordereifel und vom Mittelrhein:
+            </p>
+            <div class="area-chips">
+              <span class="area-chip">Mayen</span>
+              <span class="area-chip">Mendig</span>
+              <span class="area-chip">Polch</span>
+              <span class="area-chip">Ettringen</span>
+              <span class="area-chip">Kottenheim</span>
+              <span class="area-chip">Andernach</span>
+              <span class="area-chip">Koblenz (25 Min. über A48)</span>
+            </div>
+
+            <h3 class="condensed" style="margin: 22px 0 4px; font-size: 19px;">Öffnungszeiten</h3>
+            <table class="hours-table" aria-label="Öffnungszeiten">
+              <tbody>
+                <tr data-hours-row="mofr">
+                  <td>Montag – Freitag</td>
+                  <td class="tabular">07:30 – 18:00 Uhr</td>
+                </tr>
+                <tr data-hours-row="sa">
+                  <td>Samstag</td>
+                  <td class="tabular">09:00 – 13:00 Uhr</td>
+                </tr>
+                <tr data-hours-row="so">
+                  <td>Sonntag</td>
+                  <td>Geschlossen</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="map-card">
+            <div class="map-preview" aria-label="Statische Anfahrtsskizze Mayen und A48">
+              <svg viewBox="0 0 560 220" role="img" aria-label="Lageplan 56727 Mayen nahe A48">
+                <defs>
+                  <pattern id="bp-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+                    <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#222930" stroke-width="1"/>
+                  </pattern>
+                </defs>
+                <rect width="560" height="220" fill="#111519"/>
+                <rect width="560" height="220" fill="url(#bp-grid)"/>
+                <!-- A48 Highway -->
+                <path d="M -20 185 C 140 165, 310 135, 580 55" fill="none" stroke="#39414A" stroke-width="10"/>
+                <path d="M -20 185 C 140 165, 310 135, 580 55" fill="none" stroke="#7C8B99" stroke-width="1.5" stroke-dasharray="8 6"/>
+                <!-- B258 / Connector -->
+                <path d="M 190 220 L 245 110 L 315 20" fill="none" stroke="#2A3036" stroke-width="6"/>
+                <path d="M 110 75 L 390 120" fill="none" stroke="#2A3036" stroke-width="4"/>
+                <!-- Labels -->
+                <rect x="385" y="70" width="54" height="22" rx="3" fill="#1B1F23" stroke="#39414A"/>
+                <text x="412" y="85" fill="#E8EAED" font-size="11" font-weight="700" text-anchor="middle">A48</text>
+                <text x="485" y="42" fill="#9AA3AD" font-size="11" text-anchor="middle">Koblenz (25 Min.)</text>
+                <text x="115" y="58" fill="#9AA3AD" font-size="11" text-anchor="middle">Ettringen / Mendig</text>
+                <text x="355" y="185" fill="#9AA3AD" font-size="11" text-anchor="middle">Polch</text>
+                <!-- Pin -->
+                <circle cx="252" cy="96" r="24" fill="rgba(245,183,0,0.14)" stroke="rgba(245,183,0,0.45)"/>
+                <circle cx="252" cy="96" r="7" fill="#F5B700" stroke="#0E1012" stroke-width="2"/>
+                <rect x="268" y="82" width="132" height="32" rx="4" fill="#1B1F23" stroke="#F5B700"/>
+                <text x="278" y="96" fill="#F5B700" font-size="11" font-weight="800">EIFELWERK</text>
+                <text x="278" y="109" fill="#9AA3AD" font-size="10">56727 Mayen</text>
+              </svg>
+            </div>
+            <div class="map-card-body">
+              <div>
+                <strong style="display: block; font-size: 15px; color: var(--text-primary);" data-cfg="fullAddress">Musterstraße 12, 56727 Mayen</strong>
+                <span class="dsgvo-note">DSGVO-Hinweis: Erst beim Klick auf „Route planen“ öffnen Sie einen externen Kartendienst.</span>
+              </div>
+              <div class="map-actions">
+                <a href="https://www.google.com/maps/search/?api=1&query=50.3280,7.2229" target="_blank" rel="noopener" class="btn btn-primary" data-cfg-gmaps>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span>Route planen (Google Maps)</span>
+                </a>
+                <a href="https://maps.apple.com/?ll=50.3280,7.2229&q=Eifelwerk%20Mayen" target="_blank" rel="noopener" class="btn btn-secondary" data-cfg-amaps>
+                  <span>Apple Karten</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GUTSCHEINE & FUHRPARKS -->
+    <div class="utility-strip" aria-label="Gutscheine und Firmenkunden">
+      <div class="container utility-inner">
+        <div class="utility-item">
+          <strong>Gutscheine:</strong>
+          <span>Pflege- &amp; Service-Gutscheine direkt zum Verschenken</span>
+          <a href="https://wa.me/4915112345678?text=Hallo%20Eifelwerk%2C%20ich%20interessiere%20mich%20f%C3%BCr%20einen%20Gutschein." target="_blank" rel="noopener" class="utility-link" data-cfg-wa-gutschein>
+            <span>Per WhatsApp anfragen</span>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+        <div class="utility-item">
+          <strong>Firmen &amp; Fuhrparks:</strong>
+          <span>Sammeltermine per WhatsApp &amp; Zahlung auf Rechnung</span>
+          <a href="https://wa.me/4915112345678?text=Hallo%20Eifelwerk%2C%20wir%20m%C3%B6chten%20einen%20Sammeltermin%20f%C3%BCr%20unseren%20Fuhrpark%20anfragen." target="_blank" rel="noopener" class="utility-link" data-cfg-wa-b2b>
+            <span>Fuhrpark-Kontakt</span>
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Häufige Fragen</span>
+          <h2 class="section-title condensed">Kurz beantwortet</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-summary">
+              <span>Bleibt meine Herstellergarantie bei einer freien Werkstatt erhalten?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Ja. Nach geltendem EU-Recht bleibt Ihre Herstellergarantie vollständig bestehen, solange die Inspektion exakt nach Herstellervorgabe und mit Teilen in Erstausrüsterqualität durchgeführt wird. Bei Eifelwerk arbeiten wir genau nach diesen Vorgaben und pflegen auch digitale Servicehefte ein.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Bekomme ich für die Dauer der Reparatur einen Ersatzwagen?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Ja, auf Wunsch stellen wir Ihnen einen gepflegten Werkstattersatzwagen bereit. Geben Sie diesen Bedarf einfach bei der Terminbuchung im Rechner an, damit wir ein Fahrzeug für Sie reservieren können.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Kann ich vor Ort auf mein Fahrzeug warten?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Bei kürzeren Terminen wie einem Reifenwechsel, Klimaservice oder der HU können Sie bequem bei Kaffee und WLAN in unserem Wartebereich bleiben. Bei längeren Reparaturen melden wir uns telefonisch oder per Nachricht, sobald Ihr Wagen abholbereit ist.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Welche Zahlungsmöglichkeiten bieten Sie an?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Sie bezahlen bei Abholung bequem per EC-Karte, Kreditkarte, Apple Pay, Google Pay oder in bar. Für gewerbliche Kunden und Flottenfahrzeuge bieten wir nach vorheriger Absprache auch Zahlung auf Rechnung an.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Wie kurzfristig bekomme ich einen Termin?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Für dringende Fälle wie eine leuchtende Warnlampe, einen Reifenschaden oder eine fällige Hauptuntersuchung halten wir täglich Zeitfenster frei. Reguläre Inspektionen und Aufbereitungen planen wir in der Regel innerhalb weniger Werktage ein.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-summary">
+              <span>Bieten Sie einen Hol- und Bringservice an?</span>
+              <svg class="icon faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-answer">
+              Ja, für Kunden in Mayen sowie im Umkreis wie Mendig, Polch, Andernach und Ettringen bieten wir nach Absprache einen Hol- und Bringservice an. Alternativ erreichen Sie unseren Betrieb von der A48 aus in wenigen Minuten.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta" aria-label="Termin anfragen">
+      <div class="container">
+        <div class="final-cta-box">
+          <div>
+            <h2 class="condensed" style="margin: 0 0 6px; font-size: clamp(22px, 3.5vw, 30px);">Termin in Mayen anfragen</h2>
+            <p style="margin: 0; font-size: 14.5px; color: var(--text-secondary);">
+              Kostenloses Angebot für Ihr Fahrzeug holen – direkt im Preisrechner oder per WhatsApp.
+            </p>
+          </div>
+          <div class="final-cta-btns">
+            <a href="#rechner" class="btn btn-primary">Preis berechnen</a>
+            <a href="https://wa.me/4915112345678" target="_blank" rel="noopener" class="btn btn-secondary" data-cfg-wa-quick>WhatsApp schreiben</a>
+            <a href="tel:+492651000000" class="btn btn-ghost" data-cfg-phone-link>Anrufen</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-heading" data-cfg="name">Eifelwerk</h3>
+          <p style="margin: 0 0 8px;">Kfz-Meisterbetrieb &amp; Fahrzeugpflege</p>
+          <p style="margin: 0 0 4px;" data-cfg="fullAddress">Musterstraße 12, 56727 Mayen</p>
+          <p style="margin: 0;"><a href="tel:+492651000000" class="tabular" data-cfg-phone-link data-cfg="phone">+49 2651 000000</a></p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Bereiche</h3>
+          <ul class="footer-links">
+            <li><a href="#leistungen">Leistungen</a></li>
+            <li><a href="#rechner">Preisrechner</a></li>
+            <li><a href="#vorher-nachher">Vorher / Nachher</a></li>
+            <li><a href="#leasing-check">Leasingrückgabe-Check</a></li>
+            <li><a href="#anfahrt">Anfahrt &amp; Zeiten</a></li>
+            <li><a href="#faq">Häufige Fragen</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Rechtliches &amp; B2B</h3>
+          <ul class="footer-links">
+            <li><button type="button" class="footer-legal-btn" data-legal="impressum">Impressum</button></li>
+            <li><button type="button" class="footer-legal-btn" data-legal="datenschutz">Datenschutz</button></li>
+            <li><a href="https://wa.me/4915112345678?text=Hallo%20Eifelwerk%2C%20wir%20m%C3%B6chten%20einen%20Sammeltermin%20f%C3%BCr%20unseren%20Fuhrpark%20anfragen." target="_blank" rel="noopener" data-cfg-wa-b2b>Firmen &amp; Fuhrparks (WhatsApp)</a></li>
+            <li><a href="https://wa.me/4915112345678?text=Hallo%20Eifelwerk%2C%20ich%20interessiere%20mich%20f%C3%BCr%20einen%20Gutschein." target="_blank" rel="noopener" data-cfg-wa-gutschein>Gutscheine anfragen</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Demo-Entwurf · Ihr Logo, Ihre Preise, Ihre Bewertungen · Beispielbewertungen (Demo)</span>
+        <span>Demo-Entwurf erstellt von Renat · Webdesign für Werkstätten</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY BAR -->
+  <nav class="mobile-sticky-bar" id="mobile-sticky-bar" aria-label="Schnellaktionen mobil">
+    <a href="tel:+492651000000" class="sticky-btn" data-cfg-phone-link>
+      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>Anrufen</span>
+    </a>
+    <a href="https://wa.me/4915112345678" target="_blank" rel="noopener" class="sticky-btn" data-cfg-wa-quick>
+      <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="#rechner" class="sticky-btn is-accent">
+      <span>Preis berechnen</span>
+    </a>
+  </nav>
+
+  <!-- DESKTOP FLOATING WHATSAPP -->
+  <a href="https://wa.me/4915112345678" target="_blank" rel="noopener" class="desktop-wa-float" id="desktop-wa-float" data-cfg-wa-quick>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- LEGAL MODAL -->
+  <dialog class="legal-dialog" id="legal-modal" aria-labelledby="legal-modal-title">
+    <div class="dialog-head">
+      <h3 class="condensed" id="legal-modal-title">Impressum</h3>
+      <button type="button" class="dialog-close" id="legal-modal-close" aria-label="Fenster schließen">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="dialog-body" id="legal-modal-body"></div>
+  </dialog>
+
+  <script>
+    const CONFIG = {
+      name: "Eifelwerk",
+      subline: "Kfz-Meisterbetrieb · Mayen",
+      phone: "+49 2651 000000",
+      phoneHref: "tel:+492651000000",
+      whatsapp: "4915112345678",
+      telegram: "eifelwerk_demo",
+      street: "Musterstraße 12",
+      city: "56727 Mayen",
+      lat: 50.3280,
+      lng: 7.2229
+    };
+
+    const STORAGE_KEY = "eifelwerk_rechner_v1";
+
+    const VEHICLE_CLASSES = [
+      { id: "klein", label: "Kleinwagen", mult: 0.9, note: "z. B. Polo, Corsa, Fiesta" },
+      { id: "kompakt", label: "Kompakt", mult: 1.0, note: "z. B. Golf, Astra, A3" },
+      { id: "mittel", label: "Mittelklasse / Kombi", mult: 1.15, note: "z. B. Passat, 3er, C-Klasse" },
+      { id: "suv", label: "SUV / Van", mult: 1.3, note: "z. B. Tiguan, X3, Touran" },
+      { id: "transporter", label: "Transporter", mult: 1.45, note: "z. B. Sprinter, Transporter" }
+    ];
+
+    const SERVICES = [
+      { id: "inspektion", label: "Inspektion nach Herstellervorgabe", base: 179, fixed: false, prefix: "ab " },
+      { id: "oelwechsel", label: "Ölwechsel inkl. Markenöl", base: 89, fixed: false, prefix: "ab " },
+      { id: "huau", label: "HU/AU (Prüfer im Haus)", base: 159, fixed: true, prefix: "" },
+      { id: "raederwechsel", label: "Räderwechsel", base: 35, fixed: true, prefix: "" },
+      { id: "reifenmontage", label: "Reifen montieren + wuchten", base: 69, fixed: false, prefix: "" },
+      { id: "klima", label: "Klimaservice", base: 109, fixed: false, prefix: "" },
+      { id: "bremsen", label: "Bremsen vorn (Beläge + Scheiben)", base: 249, fixed: false, prefix: "ab " },
+      { id: "smartrepair", label: "Smart Repair (Delle / Lack)", base: 89, fixed: false, prefix: "ab " },
+      { id: "innen", label: "Innenaufbereitung", base: 149, fixed: false, prefix: "ab " },
+      { id: "aussen", label: "Außenaufbereitung + Politur", base: 249, fixed: false, prefix: "ab " },
+      { id: "keramik", label: "Keramikversiegelung", base: 790, fixed: false, prefix: "ab " }
+    ];
+
+    const OPTIONS = [
+      { id: "ersatzwagen", label: "Ersatzwagen", price: 0, note: "+ 0 € · kostenlos bei Termin" },
+      { id: "holbring", label: "Hol- & Bringservice", price: 19, note: "+ 19 € (Mayen + 15 km)" },
+      { id: "einlagerung", label: "Reifen-Einlagerung", price: 39, note: "+ 39 € / Saison" }
+    ];
+
+    const state = {
+      vehicleClass: "kompakt",
+      services: ["inspektion"],
+      options: [],
+      name: "",
+      phone: "",
+      model: "",
+      date: ""
+    };
+
+    let attachedFiles = [];
+    let photoObjectUrls = [];
+    let toastTimer = null;
+
+    function formatEuro(num) {
+      return Math.round(num).toLocaleString("de-DE") + " €";
+    }
+
+    function roundTo5(val) {
+      return Math.round(val / 5) * 5;
+    }
+
+    function showToast(message) {
+      const el = document.getElementById("toast");
+      if (!el) return;
+      el.textContent = message;
+      el.classList.add("is-visible");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.remove("is-visible");
+      }, 3600);
+    }
+
+    function applyConfig() {
+      const fullAddress = `${CONFIG.street}, ${CONFIG.city}`;
+      document.querySelectorAll('[data-cfg="name"]').forEach((el) => {
+        el.textContent = CONFIG.name.toUpperCase() === el.textContent.trim() ? CONFIG.name.toUpperCase() : CONFIG.name;
+      });
+      document.querySelectorAll('[data-cfg="subline"]').forEach((el) => { el.textContent = CONFIG.subline; });
+      document.querySelectorAll('[data-cfg="city"]').forEach((el) => { el.textContent = CONFIG.city; });
+      document.querySelectorAll('[data-cfg="phone"]').forEach((el) => { el.textContent = CONFIG.phone; });
+      document.querySelectorAll('[data-cfg="fullAddress"]').forEach((el) => { el.textContent = fullAddress; });
+      document.querySelectorAll("[data-cfg-phone-link]").forEach((el) => { el.setAttribute("href", CONFIG.phoneHref); });
+
+      const quickMsg = encodeURIComponent(`Hallo ${CONFIG.name}-Team, ich habe eine kurze Frage zu einem Werkstatt- oder Pflege-Termin in ${CONFIG.city}.`);
+      document.querySelectorAll("[data-cfg-wa-quick]").forEach((el) => {
+        el.setAttribute("href", `https://wa.me/${CONFIG.whatsapp}?text=${quickMsg}`);
+      });
+
+      const gutscheinMsg = encodeURIComponent(`Hallo ${CONFIG.name}-Team, ich interessiere mich für einen Gutschein.`);
+      document.querySelectorAll("[data-cfg-wa-gutschein]").forEach((el) => {
+        el.setAttribute("href", `https://wa.me/${CONFIG.whatsapp}?text=${gutscheinMsg}`);
+      });
+
+      const b2bMsg = encodeURIComponent(`Hallo ${CONFIG.name}-Team, wir möchten einen Sammeltermin für unseren Fuhrpark anfragen.`);
+      document.querySelectorAll("[data-cfg-wa-b2b]").forEach((el) => {
+        el.setAttribute("href", `https://wa.me/${CONFIG.whatsapp}?text=${b2bMsg}`);
+      });
+
+      document.querySelectorAll("[data-cfg-gmaps]").forEach((el) => {
+        el.setAttribute("href", `https://www.google.com/maps/search/?api=1&query=${CONFIG.lat},${CONFIG.lng}`);
+      });
+      document.querySelectorAll("[data-cfg-amaps]").forEach((el) => {
+        el.setAttribute("href", `https://maps.apple.com/?ll=${CONFIG.lat},${CONFIG.lng}&q=${encodeURIComponent(CONFIG.name + " Mayen")}`);
+      });
+    }
+
+    function updateOpenStatus() {
+      const now = new Date();
+      const day = now.getDay(); // 0 = So, 1..5 = Mo..Fr, 6 = Sa
+      const mins = now.getHours() * 60 + now.getMinutes();
+
+      let isOpen = false;
+      let text = "";
+      let rowKey = "mofr";
+
+      if (day >= 1 && day <= 5) {
+        rowKey = "mofr";
+        if (mins >= 450 && mins < 1080) {
+          isOpen = true;
+          text = "Heute geöffnet bis 18:00";
+        } else if (mins < 450) {
+          text = "Geschlossen · Öffnet heute 07:30";
+        } else if (day === 5) {
+          text = "Geschlossen · Öffnet Sa 09:00";
+        } else {
+          text = "Geschlossen · Öffnet morgen 07:30";
+        }
+      } else if (day === 6) {
+        rowKey = "sa";
+        if (mins >= 540 && mins < 780) {
+          isOpen = true;
+          text = "Heute geöffnet bis 13:00";
+        } else if (mins < 540) {
+          text = "Geschlossen · Öffnet heute 09:00";
+        } else {
+          text = "Geschlossen · Öffnet Mo 07:30";
+        }
+      } else {
+        rowKey = "so";
+        text = "Sonntag geschlossen · Öffnet Mo 07:30";
+      }
+
+      const hText = document.getElementById("header-status-text");
+      const hDot = document.getElementById("header-status-dot");
+      const mText = document.getElementById("mobile-status-text");
+      const mDot = document.getElementById("mobile-status-dot");
+
+      if (hText) hText.textContent = text;
+      if (mText) mText.textContent = text;
+      if (hDot) hDot.classList.toggle("is-open", isOpen);
+      if (mDot) mDot.classList.toggle("is-open", isOpen);
+
+      document.querySelectorAll("[data-hours-row]").forEach((tr) => {
+        tr.classList.toggle("is-today", tr.getAttribute("data-hours-row") === rowKey);
+      });
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === "object") {
+          if (VEHICLE_CLASSES.some((c) => c.id === parsed.vehicleClass)) {
+            state.vehicleClass = parsed.vehicleClass;
+          }
+          if (Array.isArray(parsed.services)) {
+            state.services = parsed.services.filter((id) => SERVICES.some((s) => s.id === id));
+          }
+          if (Array.isArray(parsed.options)) {
+            state.options = parsed.options.filter((id) => OPTIONS.some((o) => o.id === id));
+          }
+          if (typeof parsed.name === "string") state.name = parsed.name;
+          if (typeof parsed.phone === "string") state.phone = parsed.phone;
+          if (typeof parsed.model === "string") state.model = parsed.model;
+          if (typeof parsed.date === "string") state.date = parsed.date;
+        }
+      } catch (e) {
+        // Ignore storage access errors
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        // Ignore storage quota errors
+      }
+    }
+
+    function getActiveClass() {
+      return VEHICLE_CLASSES.find((c) => c.id === state.vehicleClass) || VEHICLE_CLASSES[1];
+    }
+
+    function getServicePrice(svc, mult) {
+      return svc.fixed ? svc.base : Math.round(svc.base * mult);
+    }
+
+    function calculateEstimate() {
+      const cls = getActiveClass();
+      const selectedServices = SERVICES.filter((s) => state.services.includes(s.id));
+      const selectedOptions = OPTIONS.filter((o) => state.options.includes(o.id));
+
+      const servicesSubtotal = selectedServices.reduce((sum, s) => sum + getServicePrice(s, cls.mult), 0);
+      const optionsSubtotal = selectedOptions.reduce((sum, o) => sum + o.price, 0);
+      const hasDiscount = selectedServices.length >= 2;
+      const discount = hasDiscount ? Math.round(servicesSubtotal * 0.05) : 0;
+      const netTotal = servicesSubtotal - discount + optionsSubtotal;
+
+      const minPrice = roundTo5(netTotal * 0.9);
+      const maxPrice = roundTo5(netTotal * 1.1);
+
+      return {
+        cls,
+        selectedServices,
+        selectedOptions,
+        servicesSubtotal,
+        optionsSubtotal,
+        hasDiscount,
+        discount,
+        netTotal,
+        minPrice,
+        maxPrice
+      };
+    }
+
+    function renderCalculator() {
+      const cls = getActiveClass();
+
+      // Classes
+      const classContainer = document.getElementById("calc-classes");
+      if (classContainer) {
+        classContainer.innerHTML = VEHICLE_CLASSES.map((c) => {
+          const active = c.id === state.vehicleClass;
+          return `<button type="button" class="class-btn${active ? " is-active" : ""}" role="radio" aria-checked="${active}" data-class-id="${c.id}">
+            <span class="class-btn-name">${c.label}</span>
+            <span class="class-btn-mult">${c.note}</span>
+          </button>`;
+        }).join("");
+      }
+
+      // Services
+      const svcContainer = document.getElementById("calc-services");
+      if (svcContainer) {
+        svcContainer.innerHTML = SERVICES.map((s) => {
+          const active = state.services.includes(s.id);
+          const price = getServicePrice(s, cls.mult);
+          return `<button type="button" class="service-chip${active ? " is-active" : ""}" aria-pressed="${active}" data-service-id="${s.id}">
+            <span class="chip-left">
+              <span class="chip-check" aria-hidden="true">
+                ${active ? '<svg class="icon icon-sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>' : ""}
+              </span>
+              <span class="chip-title">${s.label}</span>
+            </span>
+            <span class="chip-price tabular">${s.prefix}${formatEuro(price)}</span>
+          </button>`;
+        }).join("");
+      }
+
+      // Options
+      const optContainer = document.getElementById("calc-options");
+      if (optContainer) {
+        optContainer.innerHTML = OPTIONS.map((o) => {
+          const active = state.options.includes(o.id);
+          return `<label class="option-card${active ? " is-active" : ""}">
+            <input type="checkbox" value="${o.id}" ${active ? "checked" : ""} data-option-id="${o.id}">
+            <span class="chip-check" aria-hidden="true">
+              ${active ? '<svg class="icon icon-sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>' : ""}
+            </span>
+            <span class="option-body">
+              <span class="option-title">${o.label}</span>
+              <span class="option-price tabular">${o.note}</span>
+            </span>
+          </label>`;
+        }).join("");
+      }
+
+      // Summary
+      const calc = calculateEstimate();
+      const totalEl = document.getElementById("calc-total");
+      const sublineEl = document.getElementById("calc-subline");
+      const badgeEl = document.getElementById("calc-paket-badge");
+      const savingsEl = document.getElementById("calc-savings");
+      const listEl = document.getElementById("calc-summary-list");
+
+      if (totalEl && sublineEl) {
+        if (calc.selectedServices.length === 0 && calc.optionsSubtotal === 0) {
+          totalEl.textContent = "0 €";
+          sublineEl.textContent = "Bitte mindestens eine Leistung auswählen";
+        } else if (calc.selectedServices.length === 0) {
+          totalEl.textContent = formatEuro(calc.optionsSubtotal);
+          sublineEl.textContent = "Zusatzoption gewählt – bitte noch eine Leistung ergänzen";
+        } else {
+          totalEl.textContent = calc.minPrice === calc.maxPrice
+            ? `ca. ${formatEuro(calc.minPrice)}`
+            : `ca. ${calc.minPrice.toLocaleString("de-DE")} – ${formatEuro(calc.maxPrice)}`;
+          sublineEl.textContent = "inkl. MwSt. · verbindlicher Festpreis nach Fahrzeugcheck";
+        }
+      }
+
+      if (badgeEl && savingsEl) {
+        badgeEl.classList.toggle("is-visible", calc.hasDiscount && calc.discount > 0);
+        savingsEl.textContent = `Sie sparen ${formatEuro(calc.discount)}`;
+      }
+
+      if (listEl) {
+        const items = [];
+        items.push(`<li><span>Fahrzeugklasse</span><strong>${calc.cls.label}</strong></li>`);
+        calc.selectedServices.forEach((s) => {
+          items.push(`<li><span>${s.label}</span><strong class="tabular">${s.prefix}${formatEuro(getServicePrice(s, calc.cls.mult))}</strong></li>`);
+        });
+        calc.selectedOptions.forEach((o) => {
+          items.push(`<li><span>${o.label}</span><strong class="tabular">${o.price === 0 ? "0 €" : "+ " + formatEuro(o.price)}</strong></li>`);
+        });
+        if (calc.selectedServices.length === 0 && calc.selectedOptions.length === 0) {
+          items.push(`<li><span>Leistungen</span><strong>Noch keine Auswahl</strong></li>`);
+        }
+        listEl.innerHTML = items.join("");
+      }
+    }
+
+    function toLocalDateStr(d) {
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
+    }
+
+    function syncInputsFromState() {
+      const nameInput = document.getElementById("f-name");
+      const phoneInput = document.getElementById("f-phone");
+      const modelInput = document.getElementById("f-model");
+      const dateInput = document.getElementById("f-date");
+
+      if (nameInput) nameInput.value = state.name;
+      if (phoneInput) phoneInput.value = state.phone;
+      if (modelInput) modelInput.value = state.model;
+      if (dateInput) {
+        const tomorrow = new Date();
+        tomorrow.setHours(12, 0, 0, 0);
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        const minStr = toLocalDateStr(tomorrow);
+        dateInput.min = minStr;
+        const storedDate = state.date;
+        const storedIsValid = Boolean(
+          storedDate &&
+          storedDate >= minStr &&
+          new Date(storedDate + "T12:00:00").getDay() !== 0
+        );
+        if (storedIsValid) {
+          dateInput.value = storedDate;
+        } else {
+          dateInput.value = "";
+          state.date = "";
+        }
+        validateDateHint();
+      }
+    }
+
+    function validateDateHint(warningMessage) {
+      const dateInput = document.getElementById("f-date");
+      const hint = document.getElementById("f-date-hint");
+      if (!dateInput || !hint) return;
+      if (warningMessage) {
+        hint.textContent = warningMessage;
+        hint.className = "field-hint is-warn";
+        return;
+      }
+      if (!dateInput.value) {
+        hint.textContent = "Frühestens ab morgen (Mo–Sa)";
+        hint.className = "field-hint";
+        return;
+      }
+      const chosen = new Date(dateInput.value + "T12:00:00");
+      if (chosen.getDay() === 0) {
+        dateInput.value = "";
+        state.date = "";
+        hint.textContent = "Sonntags geschlossen – bitte Mo–Sa wählen.";
+        hint.className = "field-hint is-warn";
+      } else {
+        hint.textContent = "Wunschtermin vorgemerkt (Mo–Sa geöffnet)";
+        hint.className = "field-hint";
+      }
+    }
+
+    function validateForm() {
+      const nameInput = document.getElementById("f-name");
+      const phoneInput = document.getElementById("f-phone");
+      const feedback = document.getElementById("form-feedback");
+
+      const nameVal = (nameInput ? nameInput.value : "").trim();
+      const phoneVal = (phoneInput ? phoneInput.value : "").trim();
+
+      const nameBad = nameVal.length < 2;
+      const phoneBad = phoneVal.replace(/[^0-9+]/g, "").length < 6;
+
+      if (nameInput) nameInput.classList.toggle("is-invalid", nameBad);
+      if (phoneInput) phoneInput.classList.toggle("is-invalid", phoneBad);
+
+      if (nameBad || phoneBad) {
+        if (feedback) {
+          feedback.textContent = "Bitte geben Sie Ihren Namen und Ihre Telefonnummer für die Rückmeldung an.";
+        }
+        if (nameBad && nameInput) nameInput.focus();
+        else if (phoneBad && phoneInput) phoneInput.focus();
+        return false;
+      }
+
+      if (feedback) feedback.textContent = "";
+      return true;
+    }
+
+    function buildInquiryMessage() {
+      const calc = calculateEstimate();
+      const lines = [
+        `Hallo ${CONFIG.name}-Team, ich möchte einen Termin anfragen:`,
+        ``,
+        `Fahrzeugklasse: ${calc.cls.label}`
+      ];
+
+      if (state.model.trim()) {
+        lines.push(`Fahrzeug / Kennzeichen: ${state.model.trim()}`);
+      }
+
+      if (calc.selectedServices.length > 0) {
+        const svcLabels = calc.selectedServices.map((s) => `- ${s.label} (${s.prefix}${formatEuro(getServicePrice(s, calc.cls.mult))})`);
+        lines.push(`Leistungen:\n${svcLabels.join("\n")}`);
+      } else {
+        lines.push(`Leistungen: Allgemeine Beratung / Check`);
+      }
+
+      if (calc.selectedOptions.length > 0) {
+        lines.push(`Zusatzoptionen: ${calc.selectedOptions.map((o) => o.label).join(", ")}`);
+      }
+
+      if (calc.hasDiscount && calc.discount > 0) {
+        lines.push(`Paketvorteil (5 %): -${formatEuro(calc.discount)}`);
+      }
+
+      if (calc.selectedServices.length > 0) {
+        const rangeText = calc.minPrice === calc.maxPrice
+          ? `ca. ${formatEuro(calc.minPrice)}`
+          : `ca. ${calc.minPrice.toLocaleString("de-DE")} – ${formatEuro(calc.maxPrice)}`;
+        lines.push(`Geschätzter Preisrahmen: ${rangeText} (inkl. MwSt.)`);
+      }
+
+      if (state.date) {
+        const [y, m, d] = state.date.split("-");
+        lines.push(`Wunschtermin: ${d}.${m}.${y}`);
+      }
+
+      lines.push(`Name: ${state.name.trim()}`);
+      lines.push(`Telefon: ${state.phone.trim()}`);
+
+      if (attachedFiles.length > 0) {
+        lines.push(`Hinweis: ${attachedFiles.length} Foto(s) angehängt.`);
+      }
+
+      return lines.join("\n");
+    }
+
+    function renderPhotoPreviews() {
+      const container = document.getElementById("photo-previews");
+      const badge = document.getElementById("photo-count-badge");
+      if (!container || !badge) return;
+
+      photoObjectUrls.forEach((url) => URL.revokeObjectURL(url));
+      photoObjectUrls = [];
+
+      if (attachedFiles.length === 0) {
+        container.innerHTML = "";
+        badge.textContent = "Optional";
+        return;
+      }
+
+      badge.textContent = `${attachedFiles.length} Foto${attachedFiles.length > 1 ? "s" : ""}`;
+      container.innerHTML = attachedFiles.map((file, idx) => {
+        const url = URL.createObjectURL(file);
+        photoObjectUrls.push(url);
+        return `<div class="photo-thumb">
+          <img src="${url}" alt="Ausgewähltes Foto ${idx + 1}">
+          <button type="button" class="photo-remove" data-remove-photo="${idx}" aria-label="Foto ${idx + 1} entfernen">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>`;
+      }).join("");
+    }
+
+    function initBeforeAfterSlider() {
+      const frame = document.getElementById("ba-frame");
+      const beforeWrap = document.getElementById("ba-before-wrap");
+      const divider = document.getElementById("ba-divider");
+      const range = document.getElementById("ba-range");
+      if (!frame || !beforeWrap || !divider || !range) return;
+
+      function setPosition(pct) {
+        const clamped = Math.max(0, Math.min(100, Number(pct)));
+        beforeWrap.style.clipPath = `inset(0 ${100 - clamped}% 0 0)`;
+        divider.style.left = `${clamped}%`;
+        range.value = String(Math.round(clamped));
+      }
+
+      function updateFromClientX(clientX) {
+        const rect = frame.getBoundingClientRect();
+        if (!rect.width) return;
+        const pct = ((clientX - rect.left) / rect.width) * 100;
+        setPosition(pct);
+      }
+
+      let dragging = false;
+      range.addEventListener("input", (e) => setPosition(e.target.value));
+      range.addEventListener("pointerdown", (e) => {
+        dragging = true;
+        updateFromClientX(e.clientX);
+      });
+      window.addEventListener("pointermove", (e) => {
+        if (dragging) updateFromClientX(e.clientX);
+      });
+      window.addEventListener("pointerup", () => {
+        dragging = false;
+      });
+      window.addEventListener("pointercancel", () => {
+        dragging = false;
+      });
+
+      setPosition(50);
+    }
+
+    function initStickyObserver() {
+      const hero = document.getElementById("hero");
+      const mobileBar = document.getElementById("mobile-sticky-bar");
+      const desktopWa = document.getElementById("desktop-wa-float");
+      if (!hero) return;
+
+      const toggleBars = (visible) => {
+        if (mobileBar) mobileBar.classList.toggle("is-visible", visible);
+        if (desktopWa) desktopWa.classList.toggle("is-visible", visible);
+      };
+
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            toggleBars(!entry.isIntersecting);
+          });
+        }, { threshold: 0.12 });
+        observer.observe(hero);
+      } else {
+        window.addEventListener("scroll", () => {
+          toggleBars(window.scrollY > 380);
+        }, { passive: true });
+      }
+    }
+
+    function initLegalModal() {
+      const modal = document.getElementById("legal-modal");
+      const titleEl = document.getElementById("legal-modal-title");
+      const bodyEl = document.getElementById("legal-modal-body");
+      const closeBtn = document.getElementById("legal-modal-close");
+      if (!modal || !titleEl || !bodyEl) return;
+
+      const legalTexts = {
+        impressum: {
+          title: "Impressum (Demo-Platzhalter)",
+          html: `<p><strong>Wird mit Ihren Firmendaten befüllt.</strong></p>
+            <p>${CONFIG.name} – Kfz-Meisterbetrieb &amp; Fahrzeugpflege<br>${CONFIG.street}<br>${CONFIG.city}<br>Telefon: ${CONFIG.phone}</p>
+            <p>Hinweis: Dies ist ein unverbindlicher Demo-Entwurf. Bei Live-Schaltung werden hier Ihr vollständiger Firmenname, Vertretungsberechtigte, USt-IdNr. sowie die zuständige Handwerkskammer/Innung eingetragen.</p>`
+        },
+        datenschutz: {
+          title: "Datenschutz (Demo-Platzhalter)",
+          html: `<p><strong>Wird mit Ihren Firmendaten befüllt.</strong></p>
+            <p>Dieser Demo-Entwurf lädt <strong>keine externen Schriftarten, keine Tracking-Skripte und keine eingebetteten Karten</strong>. Ihre Eingaben im Preisrechner werden ausschließlich lokal in Ihrem Browser (localStorage) zwischengespeichert.</p>
+            <p>Erst wenn Sie aktiv auf „Per WhatsApp“, „Per Telegram“ oder „Route planen“ klicken, verlassen Sie diese Seite.</p>`
+        }
+      };
+
+      document.querySelectorAll("[data-legal]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const key = btn.getAttribute("data-legal");
+          const item = legalTexts[key] || legalTexts.impressum;
+          titleEl.textContent = item.title;
+          bodyEl.innerHTML = item.html;
+          if (typeof modal.showModal === "function") {
+            modal.showModal();
+          } else {
+            modal.setAttribute("open", "");
+          }
+        });
+      });
+
+      if (closeBtn) {
+        closeBtn.addEventListener("click", () => {
+          if (typeof modal.close === "function") modal.close();
+          else modal.removeAttribute("open");
+        });
+      }
+
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) {
+          if (typeof modal.close === "function") modal.close();
+          else modal.removeAttribute("open");
+        }
+      });
+    }
+
+    function bindCalculatorEvents() {
+      const classContainer = document.getElementById("calc-classes");
+      const svcContainer = document.getElementById("calc-services");
+      const optContainer = document.getElementById("calc-options");
+      const resetBtn = document.getElementById("calc-reset");
+
+      if (classContainer) {
+        classContainer.addEventListener("click", (e) => {
+          const btn = e.target.closest("[data-class-id]");
+          if (!btn) return;
+          state.vehicleClass = btn.getAttribute("data-class-id");
+          saveState();
+          renderCalculator();
+        });
+      }
+
+      if (svcContainer) {
+        svcContainer.addEventListener("click", (e) => {
+          const btn = e.target.closest("[data-service-id]");
+          if (!btn) return;
+          const id = btn.getAttribute("data-service-id");
+          const idx = state.services.indexOf(id);
+          if (idx >= 0) state.services.splice(idx, 1);
+          else state.services.push(id);
+          saveState();
+          renderCalculator();
+        });
+      }
+
+      if (optContainer) {
+        optContainer.addEventListener("change", (e) => {
+          const input = e.target.closest("[data-option-id]");
+          if (!input) return;
+          const id = input.getAttribute("data-option-id");
+          if (input.checked) {
+            if (!state.options.includes(id)) state.options.push(id);
+          } else {
+            state.options = state.options.filter((o) => o !== id);
+          }
+          saveState();
+          renderCalculator();
+        });
+      }
+
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          state.vehicleClass = "kompakt";
+          state.services = [];
+          state.options = [];
+          attachedFiles = [];
+          renderPhotoPreviews();
+          saveState();
+          renderCalculator();
+          showToast("Rechner-Auswahl zurückgesetzt");
+        });
+      }
+
+      // Service card "In den Rechner" & Leasing CTA buttons
+      document.querySelectorAll(".js-add-service").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const ids = (btn.getAttribute("data-services") || "")
+            .split(",")
+            .map((s) => s.trim())
+            .filter(Boolean);
+
+          ids.forEach((id) => {
+            if (SERVICES.some((s) => s.id === id) && !state.services.includes(id)) {
+              state.services.push(id);
+            }
+          });
+          saveState();
+          renderCalculator();
+
+          const target = document.getElementById("rechner");
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+          showToast("Leistung in den Preisrechner übernommen");
+        });
+      });
+
+      // Form inputs
+      const nameInput = document.getElementById("f-name");
+      const phoneInput = document.getElementById("f-phone");
+      const modelInput = document.getElementById("f-model");
+      const dateInput = document.getElementById("f-date");
+
+      if (nameInput) {
+        nameInput.addEventListener("input", () => {
+          state.name = nameInput.value;
+          nameInput.classList.remove("is-invalid");
+          saveState();
+        });
+      }
+      if (phoneInput) {
+        phoneInput.addEventListener("input", () => {
+          state.phone = phoneInput.value;
+          phoneInput.classList.remove("is-invalid");
+          saveState();
+        });
+      }
+      if (modelInput) {
+        modelInput.addEventListener("input", () => {
+          state.model = modelInput.value;
+          saveState();
+        });
+      }
+      if (dateInput) {
+        dateInput.addEventListener("change", () => {
+          const val = dateInput.value;
+          const minStr = dateInput.min || "";
+          if (!val) {
+            state.date = "";
+            validateDateHint();
+            saveState();
+            return;
+          }
+          if (minStr && val < minStr) {
+            dateInput.value = "";
+            state.date = "";
+            validateDateHint("Frühestens ab morgen (Mo–Sa) – bitte Datum ab morgen wählen.");
+            saveState();
+            return;
+          }
+          const chosen = new Date(val + "T12:00:00");
+          if (chosen.getDay() === 0) {
+            dateInput.value = "";
+            state.date = "";
+            validateDateHint("Sonntags geschlossen – bitte Mo–Sa wählen.");
+            saveState();
+            return;
+          }
+          state.date = val;
+          validateDateHint();
+          saveState();
+        });
+      }
+
+      // Photo input
+      const photoInput = document.getElementById("f-photos");
+      const previews = document.getElementById("photo-previews");
+      if (photoInput) {
+        photoInput.addEventListener("change", () => {
+          const files = Array.from(photoInput.files || []).filter((f) => f.type.startsWith("image/"));
+          attachedFiles = attachedFiles.concat(files).slice(0, 6);
+          photoInput.value = "";
+          renderPhotoPreviews();
+          if (files.length > 0) {
+            showToast(`${attachedFiles.length} Foto(s) vorbereitet`);
+          }
+        });
+      }
+      if (previews) {
+        previews.addEventListener("click", (e) => {
+          const rmBtn = e.target.closest("[data-remove-photo]");
+          if (!rmBtn) return;
+          const idx = Number(rmBtn.getAttribute("data-remove-photo"));
+          if (!Number.isNaN(idx)) {
+            attachedFiles.splice(idx, 1);
+            renderPhotoPreviews();
+          }
+        });
+      }
+
+      // Action buttons
+      const btnWa = document.getElementById("btn-whatsapp");
+      const btnTg = document.getElementById("btn-telegram");
+      const btnCb = document.getElementById("btn-callback");
+
+      if (btnWa) {
+        btnWa.addEventListener("click", async () => {
+          if (!validateForm()) return;
+          const message = buildInquiryMessage();
+          const waUrl = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(message)}`;
+
+          if (attachedFiles.length > 0 && navigator.canShare) {
+            try {
+              if (navigator.canShare({ files: attachedFiles })) {
+                await navigator.share({
+                  title: `Terminanfrage – ${CONFIG.name}`,
+                  text: message,
+                  files: attachedFiles
+                });
+                return;
+              }
+            } catch (err) {
+              if (err && err.name === "AbortError") return;
+            }
+          }
+
+          window.open(waUrl, "_blank", "noopener");
+          if (attachedFiles.length > 0) {
+            showToast("WhatsApp geöffnet – bitte die Fotos direkt im Chat anhängen");
+          }
+        });
+      }
+
+      if (btnTg) {
+        btnTg.addEventListener("click", async () => {
+          if (!validateForm()) return;
+          const message = buildInquiryMessage();
+          try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              await navigator.clipboard.writeText(message);
+              showToast("Anfragetext kopiert – jetzt in Telegram einfügen");
+            } else {
+              showToast("Telegram wird geöffnet");
+            }
+          } catch (e) {
+            showToast("Telegram wird geöffnet");
+          }
+          window.open(`https://t.me/${CONFIG.telegram}`, "_blank", "noopener");
+        });
+      }
+
+      if (btnCb) {
+        btnCb.addEventListener("click", () => {
+          if (!validateForm()) return;
+          showToast(`Direktanruf an ${CONFIG.phone} – wir rufen Sie auch gern zurück`);
+          window.location.href = CONFIG.phoneHref;
+        });
+      }
+    }
+
+    function syncHeaderOffset() {
+      const header = document.querySelector(".site-header");
+      if (!header) return;
+      document.documentElement.style.setProperty("--header-offset", `${header.offsetHeight + 12}px`);
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      syncHeaderOffset();
+      window.addEventListener("resize", syncHeaderOffset);
+      applyConfig();
+      updateOpenStatus();
+      loadState();
+      syncInputsFromState();
+      renderCalculator();
+      bindCalculatorEvents();
+      initBeforeAfterSlider();
+      initStickyObserver();
+      initLegalModal();
+      setInterval(updateOpenStatus, 60000);
+    });
+  </script>
+</body>
+</html>
